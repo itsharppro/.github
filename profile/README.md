@@ -57,11 +57,22 @@ frameworks for developers. The team was founded and is led by **Andrii Voznesens
 | [**Paralax**](https://github.com/itsharppro/Paralax) | Modular framework for distributed microservices: CQRS, gRPC, authentication, message brokers, logging, cloud-native integrations | C#, .NET 9 | [![NuGet](https://img.shields.io/badge/NuGet-Paralax-004880?logo=nuget)](https://www.nuget.org/packages?q=Paralax) ![stars](https://img.shields.io/github/stars/itsharppro/Paralax?style=social) |
 | [**Nuar**](https://github.com/itsharppro/Nuar) | Distributed API gateway | C#, .NET | ![stars](https://img.shields.io/github/stars/itsharppro/Nuar?style=social) |
 | [**clean_architecture_service_laravel**](https://github.com/itsharppro/clean_architecture_service_laravel) | Clean architecture in a real-world Laravel service, fully documented | PHP, Laravel, Vue | ![license](https://img.shields.io/github/license/itsharppro/clean_architecture_service_laravel) |
+| [**it_solutions_laravel**](https://github.com/itsharppro/it_solutions_laravel) | IT Solutions – company website and service catalogue (proprietary) | PHP, Laravel | ![stars](https://img.shields.io/github/stars/itsharppro/it_solutions_laravel?style=social) |
 
 ```bash
 # Start a microservice with Paralax
 dotnet add package Paralax
 ```
+
+## 📱 Our products
+
+<p align="center">
+  <a href="https://www.itsharppro.com/case-study/itpro-print/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-itpro-print-dark.svg"><img alt="IT#Pro Print – iOS app for printing and scanning" src="./assets/card-itpro-print-light.svg" width="40%"></picture></a>
+</p>
+
+| Product | What it is | Platform | Links |
+|---|---|---|---|
+| **IT#Pro Print** | Finds the printers and scanners on your Wi-Fi, shows ink and toner levels, prints through AirPrint and scans to PDF over eSCL. No account, no cloud. | iPhone &amp; iPad, iOS 17+ · Swift, SwiftUI | [App Store](https://apps.apple.com/app/it-pro-print/id6842963563) · [Case study](https://www.itsharppro.com/case-study/itpro-print/) |
 
 ## 🛠️ Technologies we work with
 
