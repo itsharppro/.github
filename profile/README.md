@@ -58,6 +58,7 @@ frameworks for developers. The team was founded and is led by **Andrii Voznesens
 | [**Nuar**](https://github.com/itsharppro/Nuar) | Distributed API gateway | C#, .NET | ![stars](https://img.shields.io/github/stars/itsharppro/Nuar?style=social) |
 | [**clean_architecture_service_laravel**](https://github.com/itsharppro/clean_architecture_service_laravel) | Clean architecture in a real-world Laravel service, fully documented | PHP, Laravel, Vue | ![license](https://img.shields.io/github/license/itsharppro/clean_architecture_service_laravel) |
 | [**it_solutions_laravel**](https://github.com/itsharppro/it_solutions_laravel) | IT Solutions – company website and service catalogue (proprietary) | PHP, Laravel | ![stars](https://img.shields.io/github/stars/itsharppro/it_solutions_laravel?style=social) |
+| [**printer_ios**](https://github.com/itsharppro/printer_ios) | IT#Pro Print – iOS &amp; iPadOS app: Wi-Fi printers and scanners, ink levels, AirPrint printing, eSCL scanning ([case study](https://www.itsharppro.com/case-study/itpro-print/), [App Store](https://apps.apple.com/app/it-pro-print/id6842963563)) | Swift, SwiftUI | ![stars](https://img.shields.io/github/stars/itsharppro/printer_ios?style=social) |
 
 ```bash
 # Start a microservice with Paralax
